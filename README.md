@@ -4,6 +4,10 @@
 
 **Cross-Platform Applications for Face and Identity Verification Using Cloud-based SaaS**
 
+## Motivation
+
+The FIVUCSAS Android app is a full native client rather than a thin OAuth shell: it implements native login with adaptive MFA across all 10 methods, native NFC document reading and card enrollment, and on-device biometric capture. It integrates FIDO2/WebAuthn through the Android Credential Manager, so passkey registration and authentication use the platform authenticator. The same Kotlin Multiplatform codebase also ships a standalone TOTP authenticator and a desktop client, both built on the shared module.
+
 ## Authenticator
 
 Starting in v5.1.0 the Android app ships a standalone TOTP authenticator
@@ -360,7 +364,9 @@ The codebase underwent a comprehensive 14-day architectural refactoring:
 
 Part of the FIVUCSAS platform developed at Marmara University.
 
-Copyright 2025-2026 FIVUCSAS Team. All rights reserved.
+Released under the MIT License. See [`LICENSE`](LICENSE).
+
+Copyright (c) 2026 FIVUCSAS Contributors.
 
 ---
 
